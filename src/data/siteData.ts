@@ -1,8 +1,13 @@
+import heroMobileImg from '../assets/images/hero_mobile_crane_1795271645377.jpg';
+import industrialMachineryImg from '../assets/images/industrial_machinery_lift_1795271645610.jpg';
+import infrastructureBridgeImg from '../assets/images/infrastructure_bridge_crane_1795271645316.jpg';
+import structuralSteelImg from '../assets/images/structural_steel_installation_1795271645079.jpg';
+
 export const SITE_IMAGES = {
-  heroMobile: '/src/assets/images/hero_mobile_crane_1795271645377.jpg',
-  industrialMachinery: '/src/assets/images/industrial_machinery_lift_1795271645610.jpg',
-  infrastructureBridge: '/src/assets/images/infrastructure_bridge_crane_1795271645316.jpg',
-  structuralSteel: '/src/assets/images/structural_steel_installation_1795271645079.jpg',
+  heroMobile: heroMobileImg,
+  industrialMachinery: industrialMachineryImg,
+  infrastructureBridge: infrastructureBridgeImg,
+  structuralSteel: structuralSteelImg,
 } as const;
 
 export const COMPANY_INFO = {
