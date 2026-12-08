@@ -1,0 +1,6 @@
+{
+  "name": "Kestrel Heavy Lift — Crane Rental & Heavy Lifting Services",
+  "description": "Precision crane rental, mobile crane hire, industrial machinery moving, and heavy lifting services for construction, infrastructure, and manufacturing projects.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

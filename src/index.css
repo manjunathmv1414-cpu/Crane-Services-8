@@ -1,0 +1,84 @@
+@import "tailwindcss";
+
+@theme {
+  --color-indigo-brand: #141B3A;
+  --color-indigo-surface: #1C254B;
+  --color-indigo-deep: #0E132B;
+  --color-violet-accent: #5B3A8C;
+  --color-amber-signal: #F2A541;
+  --color-amber-hover: #E0912B;
+  --color-maroon-deep: #4A0E0E;
+  --color-ivory-canvas: #F5F1E8;
+  --color-ivory-surface: #EBE5D8;
+  --color-ivory-border: #DDD5C4;
+
+  --font-display: "Manrope", system-ui, -apple-system, sans-serif;
+  --font-sans: "DM Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    background-color: #F5F1E8;
+    color: #141B3A;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  button, a, input, select, textarea {
+    outline-color: #F2A541;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Subtle architectural blueprint engineering grid */
+.bg-blueprint-dark {
+  background-image:
+    linear-gradient(to right, rgba(245, 241, 232, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(245, 241, 232, 0.05) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+.bg-blueprint-light {
+  background-image:
+    linear-gradient(to right, rgba(20, 27, 58, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(20, 27, 58, 0.045) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+.bg-blueprint-maroon {
+  background-image:
+    linear-gradient(to right, rgba(245, 241, 232, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(245, 241, 232, 0.04) 1px, transparent 1px);
+  background-size: 56px 56px;
+}
+
+@keyframes subtleCableSway {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(8px);
+  }
+}
+
+.animate-cable-sway {
+  animation: subtleCableSway 5s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-cable-sway {
+    animation: none;
+  }
+}
